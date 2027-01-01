@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.webp binary
+*.jpg binary
+*.png binary
+studio/vendor/* linguist-vendored
+studio/catalog.json linguist-generated
+cuts/* linguist-generated
+
