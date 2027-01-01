@@ -1,57 +1,28 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hunt Club • Cyber Security Stickers</title>
-<style>
-*{box-sizing:border-box}html{color-scheme:dark;--acid:#c6fc68;--base:#10181f;--muted:#b2c2cd;--border:#384650}
-body{background:var(--base);margin:0;color:#f9f6e9;font:15px/1.45 "Segoe UI",Arial,sans-serif}
-button,input,select{font:inherit;color:inherit;background:#1b2832;border:1px solid #485864;border-radius:7px;padding:8px 10px;min-width:0}
-button,select,input[type=checkbox]{cursor:pointer}input[type=checkbox]{accent-color:var(--acid)}button:hover,select:hover,button.on{border-color:var(--acid);color:var(--acid)}
-button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid orange}
-.brand,header,.row,.toolbar,.count,.adjust,.tag{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header{padding:18px 3vw;border-bottom:1px solid var(--border);justify-content:space-between}b,small,.mono,.count,summary{font-family:Consolas,monospace}
-.brand{font-weight:900;font-size:21px;letter-spacing:-.6px}.brand svg{color:var(--acid)}.brand span{font-weight:400;font-size:14px;letter-spacing:.4px;color:var(--muted);margin-left:12px}
-main{display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:26px;padding:24px 3vw}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,3vw,44px);line-height:1.18;letter-spacing:-.045em}h2{font-size:22px;letter-spacing:-.03em}p,.sub{color:var(--muted);font-size:14px}
-#found,small,.tag{font:700 12px Consolas,monospace;color:var(--acid);letter-spacing:.035em}#found{white-space:nowrap}
-.row{justify-content:space-between}.toolbar{margin:18px 0 12px}.toolbar input{flex:2 0 165px}.toolbar select{flex:1;max-width:205px}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:14px;margin-top:14px}
-.card{background:#1c2831;border-radius:13px;border:1px solid var(--border);display:flex;flex-direction:column;overflow:hidden;position:relative}
-.card.sel{border-color:var(--acid);box-shadow:0 0 0 1px var(--acid)}
-.pick{position:relative;display:block;padding:15px;width:100%;height:auto;aspect-ratio:1.12;background:radial-gradient(ellipse at 50% 45%,#475969,#263744);border:0;border-radius:0;overflow:hidden}
-.pick img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;padding:15px;transition:transform .16s}.pick:hover img{transform:scale(1.035)}
-.pick span{position:absolute;right:8px;top:8px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#0d151d;color:white;border:1px solid #89969d;font-size:19px;font-weight:bold}
-.sel .pick span{background:var(--acid);color:#10212b;border-color:var(--acid)}
-.body{display:flex;flex-direction:column;gap:6px;padding:13px;flex:1}.body h3{font-size:16px;line-height:1.22;min-height:2.4em}.body .sub{font-size:13px}.count{justify-content:space-between;margin-top:auto;gap:4px}
-.count button{font-weight:bold;padding:3px 10px;font-size:17px}.count .dim{font:13px Consolas,monospace;background:none;border:0;padding:5px 0;color:#e3edf4;text-decoration:underline;text-underline-offset:4px}
-.count .dim:hover{color:var(--acid)}.adjust{gap:6px;flex-wrap:nowrap}.adjust output{min-width:16px;text-align:center}
-aside{position:sticky;top:10px;align-self:start;border:1px solid var(--border);border-radius:14px;background:#16222b;padding:17px;display:grid;gap:12px;max-height:calc(100vh - 20px);overflow:auto}
-#preview{background:#0e161b;display:grid;place-items:center;border-radius:8px;padding:10px}#preview svg{max-width:100%;height:auto;max-height:30vh;background:white;box-shadow:0 3px 8px #0005}
-#preview p{padding:28px 8px;text-align:center}.primary,.primary:hover{background:var(--acid);color:#192318;border:1px solid var(--acid);font-weight:bold}.primary:hover{background:#e1ffac}
-#status,.hint{font-size:13px;color:#b7c7d1}#status.warn,.warn{color:#ffbb75}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:9px}.twocol input,aside select{width:100%}
-aside label{font-size:14px}aside label input{margin-top:4px}details summary{cursor:pointer;color:#cbd9e2;font-size:14px}details[open] summary{margin-bottom:10px}details p{margin:9px 0}
-#pages button{padding:3px 10px}dialog{width:min(430px,94vw);background:#17232c;color:white;border:1px solid #526977;border-radius:16px;padding:22px}dialog::backdrop{background:#020a10bc}
-#big{width:100%;height:33vh;object-fit:contain;background:#fff;border-radius:10px;margin:10px 0}dialog p{margin:10px 0}#edge{width:100px}#empty{padding:50px 0}.sub button{padding:4px 9px;font-size:13px}
-[hidden]{display:none!important}
-@media(max-width:930px){main{grid-template-columns:minmax(0,1fr) 285px;padding:15px;gap:12px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.body{padding:10px}.count{flex-wrap:wrap}}
-@media(max-width:740px){main{grid-template-columns:100%}aside{position:static;max-height:none}.brand span{display:none}header{padding:12px}#jump{display:block}.toolbar select{max-width:50%}.toolbar input{flex-basis:100%}.body h3{font-size:14px}.count .dim{font-size:12px}.adjust{width:100%;justify-content:space-between}}
-@media(min-width:741px){#jump{display:none}}
-#order{min-width:132px}#latest{font-weight:700;color:var(--acid)}#latest.on{background:var(--acid);color:#10181f}@media(max-width:740px){.toolbar select{flex:1 1 110px;max-width:none}#order{min-width:0;flex-basis:132px}}</style></head><body>
-<header><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="18" r="14"/><circle cx="18" cy="18" r="8"/><path d="M18 18L32 4M18 0v8M0 18h8M18 28v8M28 18h8"/><circle cx="18" cy="18" r="2" fill="currentColor"/></svg>HUNT CLUB <span>CYBER SECURITY STICKERS</span></div>
-<div class="row"><button id="save">Save picks</button><button id="load">Load picks</button><input type="file" id="file" accept=".json" hidden><button id="jump" class="primary">Sheets ↓</button></div></header>
-<main><section><div class="row"><h1>Pick your stickers</h1><span id="found"></span></div>
-<p>Click artwork to select it. Click the dimensions to resize or inspect a design.</p>
-<div class="toolbar"><input type="search" id="query" placeholder="Search designs or IDs" aria-label="Search stickers"><select id="theme" aria-label="Topic"><option value="">All topics</option></select><select id="mood" aria-label="Style"><option value="">All styles</option></select><select id="order" aria-label="Sort stickers"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div>
-<div class="row sub"><div class="row"><button id="latest" aria-pressed="false" title="Toggle the 50 most recent additions">Newest 50</button><button id="only" aria-pressed="false">Selected only</button><button id="add">Add visible</button></div><button id="clear">Clear picks</button></div>
+<meta name="theme-color" content="#070d10"><style>{{THEME}}</style></head><body>
+<header><div class="row wrap"><div class="brand"><svg width="54" height="32" viewBox="0 0 54 32" aria-hidden="true"><path fill="currentColor" d="M12 3h8l-5 10h9l5-10h8L24 29h-8l5-10h-9L7 29H0zM39 3h15l-3 6h-8l-7 14h10l-3 6H26Z"/></svg><span>Sticker Studio</span></div>
+<div class="actions"><button id="load"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V5q0-1 1-1h5l3 3h7q1 0 1 1v3M3 19l3-8h16l-3 9H4Z"/></svg>Load picks</button><button id="save"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h12l5 5v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM7 3v6h9V3M7 21v-7h10v7"/></svg>Save picks</button><input type="file" id="file" accept=".json" hidden></div></div></header>
+<button id="jump" class="primary"></button>
+<main class="wrap"><section id="library">
+<img class="cover" width="2220" height="740" src="data:image/png;base64,{{COVER}}" alt="Hunt Club · Cyber Security Stickers · 250 designs across 30 topics">
+<div class="row heading"><div class="group"><h1>Sticker library</h1><span id="found" aria-live="polite"></span></div>
+<div class="actions filters"><button id="latest" aria-pressed="false" title="Toggle the 50 most recent additions"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2"/></svg>Newest 50</button><button id="only" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0Zm5 0 3 3 5-6"/></svg>Selected only</button><button id="add"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>Add visible</button></div></div>
+<div class="toolbar"><label class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6"/></svg><input type="search" id="query" placeholder="Search designs or IDs" aria-label="Search stickers"></label><select id="theme" aria-label="Topic"><option value="">All topics</option></select><select id="mood" aria-label="Style"><option value="">All styles</option></select><select id="order" aria-label="Sort stickers"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div>
 <div id="grid"></div><p id="empty" hidden>No matching stickers. Change a filter or turn off Selected only.</p></section>
-<aside id="panel"><div class="row"><h2>Your sheets</h2><small id="total"></small></div>
+<aside id="panel"><div class="row"><h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg>Your sheets</h2><small id="total"></small></div>
+<div class="row paper"><label for="paper">Paper size</label><button id="clear">Clear picks</button></div>
 <select id="paper" aria-label="Paper format"><option value="letter">US Letter · 8.5 × 11 in</option><option value="a4">A4 · 210 × 297 mm</option><option value="a5">A5 · 148 × 210 mm</option><option value="photo">4 × 6 in</option><option value="legal">US Legal · 8.5 × 14 in</option><option value="custom">Custom paper</option></select>
 <div id="custom" class="twocol" hidden><label>Width (in)<input type="number" min="2" max="48" step="any" id="pw" value="8.5"></label><label>Height (in)<input type="number" min="2" max="48" step="any" id="ph" value="11"></label></div>
-<div id="preview"></div><div id="pages" class="row"><button id="back" aria-label="Previous sheet">←</button><span class="mono" id="pageNo"></span><button id="next" aria-label="Next sheet">→</button></div>
+<div class="stage"><div id="preview"></div></div><div id="pages" class="row"><button id="back" aria-label="Previous sheet">←</button><span class="mono" id="pageNo"></span><button id="next" aria-label="Next sheet">→</button></div>
 <div class="twocol"><label>Margin (in)<input id="margin" type="number" step="0.05" value="0.4" min="0" max="5"></label><label>Gap (in)<input id="gap" type="number" step="0.05" value="0.15" min="0" max="3"></label></div>
-<label><input id="cuts" type="checkbox" checked> Print gray cut outlines</label>
+<label class="check"><input id="cuts" type="checkbox" checked> Print gray cut outlines</label>
 <p id="status" role="status"></p>
-<button class="primary" id="pdf">Download print PDF</button><button id="svg">Cut SVG · current sheet</button>
+<button class="primary" id="pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download print PDF</button><button id="svg"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9 20 3M4 3l16 16M9 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM9 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm-1-2 3-3"/></svg>Cut SVG · current sheet</button>
+<a class="return" href="#library">↑ Back to stickers</a>
 <details><summary>Printing &amp; sizing</summary>
+<p>Select artwork to add a sticker. Click its dimensions to inspect or resize it.</p>
 <p>Dimensions show the width and height to the outside cut line. Each side gets a white buffer of 3% of the long artwork edge. The preview is scaled to the window.</p>
 <p>Print the PDF on matching white full-sheet stock at 100% or Actual Size. Test on plain paper. Cut along the gray outlines. Smaller margins may clip on some printers.</p>
 <p>SVG contains only the paths for the page shown. Registration marks are not included. Set up alignment in your cutter software before using a machine.</p>

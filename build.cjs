@@ -17,6 +17,8 @@ const designs = catalog.map(entry => {
   };
 });
 const parts = {
+  COVER: read('gallery/cover.png', 'base64'),
+  THEME: read('studio/theme.css'),
   PDF_LIB: read('studio/vendor/pdf-lib.min.js'),
   LAYOUT: read('studio/layout.js'),
   INTERFACE: read('studio/interface.js'),
